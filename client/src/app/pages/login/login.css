@@ -1,0 +1,27 @@
+.form{
+width:350px;
+display:flex;
+flex-direction:column;
+margin: auto;
+margin-top: 15vh;
+gap:15px;
+}
+
+input{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:10px;
+background:#2563eb;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#1d4ed8;
+}

@@ -1,0 +1,36 @@
+<nav class="navbar">
+
+  <h2 class="logo">WorkOps</h2>
+
+  <div class="links">
+
+    <a routerLink="/">Home</a>
+
+    <!-- NOT LOGGED IN -->
+    <ng-container *ngIf="!isLoggedIn()">
+
+      <a routerLink="/login">Login</a>
+      <a routerLink="/register">Register</a>
+
+    </ng-container>
+
+    <!-- LOGGED IN -->
+    <ng-container *ngIf="isLoggedIn()">
+
+      <a *ngIf="role() === 'Admin'" routerLink="/admin">
+        Admin Panel
+      </a>
+
+      <a *ngIf="role() === 'Employee'" routerLink="/employee">
+        Employee Panel
+      </a>
+
+      <button (click)="logout()">Logout</button>
+
+    </ng-container>
+
+  </div>
+
+</nav>
+
+<router-outlet></router-outlet>
